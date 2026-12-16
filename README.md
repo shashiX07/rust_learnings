@@ -8,7 +8,7 @@ clone the repository and navigate to the project you wants to run:
 git clone https://github.com/shashix07/rust_learnings
 cd rust_learnings/<project-folder>
 cargo run
-
+```
 ---
 
 Built with 🦀 by **Shashikant Kataria**
